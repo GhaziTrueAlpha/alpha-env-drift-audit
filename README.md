@@ -4,11 +4,13 @@
 
 **Stack:** Ruby
 
-**Status:** v0.2.0 development checkpoint (2019-12-19)
+**Status:** v0.4.0 development checkpoint (2021-02-27)
 
 ## Recent checkpoints
 - v0.1.0 (2019-12-07): Create dotenv parser library with line numbers and syntax errors
 - v0.2.0 (2019-12-19): capture Add baseline environment contract sample for billing service implementation notes in DEVLOG
+- v0.3.0 (2021-02-25): Add baseline environment contract sample for billing service
+- v0.4.0 (2021-02-27): record Add drifted production env sample with empty and short secrets implementation notes in DEVLOG
 
 ## Next milestone
-- v0.3.0: Add baseline environment contract sample for billing service
+- v0.5.0: Add drifted production env sample with empty and short secrets
