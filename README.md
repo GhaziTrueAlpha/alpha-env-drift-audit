@@ -4,13 +4,15 @@
 
 **Stack:** Ruby
 
-**Status:** v0.4.0 development checkpoint (2021-02-27)
+**Status:** v0.6.0 development checkpoint (2023-01-28)
 
 ## Recent checkpoints
 - v0.1.0 (2019-12-07): Create dotenv parser library with line numbers and syntax errors
 - v0.2.0 (2019-12-19): capture Add baseline environment contract sample for billing service implementation notes in DEVLOG
 - v0.3.0 (2021-02-25): Add baseline environment contract sample for billing service
 - v0.4.0 (2021-02-27): record Add drifted production env sample with empty and short secrets implementation notes in DEVLOG
+- v0.5.0 (2023-01-23): Add drifted production env sample with empty and short secrets
+- v0.6.0 (2023-01-28): outline Add structural drift audit for missing, extra, and duplicate keys implementation notes in DEVLOG
 
 ## Next milestone
-- v0.5.0: Add drifted production env sample with empty and short secrets
+- v0.7.0: Add structural drift audit for missing, extra, and duplicate keys
