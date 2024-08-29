@@ -12,3 +12,6 @@
 ## v0.8.0 — 2023-03-02
 - clarify Add CLI entry point combining parser and drift audit output implementation notes in DEVLOG
 
+## v0.11.0 — 2024-08-29
+- clarify Add starter tests for dotenv parsing and structural drift findings implementation notes in DEVLOG
+

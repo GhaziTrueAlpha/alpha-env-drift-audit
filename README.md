@@ -4,15 +4,15 @@
 
 **Stack:** Ruby
 
-**Status:** v0.8.0 development checkpoint (2023-03-02)
+**Status:** v0.11.0 development checkpoint (2024-08-29)
 
 ## Recent checkpoints
-- v0.3.0 (2021-02-25): Add baseline environment contract sample for billing service
-- v0.4.0 (2021-02-27): record Add drifted production env sample with empty and short secrets implementation notes in DEVLOG
-- v0.5.0 (2023-01-23): Add drifted production env sample with empty and short secrets
 - v0.6.0 (2023-01-28): outline Add structural drift audit for missing, extra, and duplicate keys implementation notes in DEVLOG
 - v0.7.0 (2023-02-21): Add structural drift audit for missing, extra, and duplicate keys
 - v0.8.0 (2023-03-02): clarify Add CLI entry point combining parser and drift audit output implementation notes in DEVLOG
+- v0.9.0 (2023-05-01): Add CLI entry point combining parser and drift audit output
+- v0.10.0 (2024-08-21): Add value safety checks for placeholders, weak secrets, and redaction
+- v0.11.0 (2024-08-29): clarify Add starter tests for dotenv parsing and structural drift findings implementation notes in DEVLOG
 
 ## Next milestone
-- v0.9.0: Add CLI entry point combining parser and drift audit output
+- v0.12.0: Add starter tests for dotenv parsing and structural drift findings
