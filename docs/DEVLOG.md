@@ -15,3 +15,6 @@
 ## v0.11.0 — 2024-08-29
 - clarify Add starter tests for dotenv parsing and structural drift findings implementation notes in DEVLOG
 
+## v0.13.0 — 2025-08-18
+- expand Harden dotenv parser for export, quotes, and invalid key names implementation notes in DEVLOG
+
