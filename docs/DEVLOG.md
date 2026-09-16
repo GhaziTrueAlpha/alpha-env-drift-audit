@@ -18,3 +18,6 @@
 ## v0.13.0 — 2025-08-18
 - expand Harden dotenv parser for export, quotes, and invalid key names implementation notes in DEVLOG
 
+## v0.16.0 — 2026-09-16
+- review Add dotenv edge-case fixture with quotes, exports, and reused values implementation notes in DEVLOG
+
