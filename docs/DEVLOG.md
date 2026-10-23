@@ -21,3 +21,6 @@
 ## v0.16.0 — 2026-09-16
 - review Add dotenv edge-case fixture with quotes, exports, and reused values implementation notes in DEVLOG
 
+## v0.18.0 — 2026-10-23
+- refine Add expanded env audit tests for secret variety, redaction, and fixtures implementation notes in DEVLOG
+
