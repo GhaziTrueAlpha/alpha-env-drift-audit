@@ -24,3 +24,6 @@
 ## v0.18.0 — 2026-10-23
 - refine Add expanded env audit tests for secret variety, redaction, and fixtures implementation notes in DEVLOG
 
+## v0.20.0 — 2026-11-21
+- record Detect reused secrets, sort missing keys last, and finalize env checks implementation notes in DEVLOG
+
