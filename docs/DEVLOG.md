@@ -27,3 +27,6 @@
 ## v0.20.0 — 2026-11-21
 - record Detect reused secrets, sort missing keys last, and finalize env checks implementation notes in DEVLOG
 
+## v0.21.0 — 2026-12-02
+- tighten Detect reused secrets, sort missing keys last, and finalize env checks implementation notes in DEVLOG
+
