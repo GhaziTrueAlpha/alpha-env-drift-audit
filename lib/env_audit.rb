@@ -36,6 +36,7 @@ module EnvAudit
     base_map = {}
     base_entries.each { |e| base_map[e[:key]] = e[:value] }
     seen = {}
+    secret_values = {}
     target_entries.each do |e|
       k = e[:key]
       v = e[:value]
@@ -62,11 +63,16 @@ module EnvAudit
       elsif char_classes(v) <= 1
         findings << { level: "warning", code: "low_variety_secret", key: k, line: ln, detail: "secret uses a single character class" }
       end
+      if secret_values.key?(v)
+        findings << { level: "warning", code: "reused_secret", key: k, line: ln, detail: "same secret value as " + secret_values[v] }
+      else
+        secret_values[v] = k
+      end
     end
     base_map.each_key do |k|
       next if seen.key?(k)
       findings << { level: "error", code: "missing_key", key: k, line: nil, detail: "required by baseline but absent" }
     end
-    findings.sort_by { |f| [f[:line] || 0, f[:code], f[:key].to_s] }
+    findings.sort_by { |f| [f[:line] || 1_000_000, f[:code], f[:key].to_s] }
   end
 end
